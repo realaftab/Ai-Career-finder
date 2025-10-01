@@ -1,1 +1,1 @@
-# CareerCompassAI - AI Resume Job Finder
+#AI Resume Job Finder
